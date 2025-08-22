@@ -1,10 +1,11 @@
 import { StyleSheet, Text, View } from "react-native";
-import { theme } from "@/theme";
-import { useUserStore } from "@/store/userStore";
 import { useRouter } from "expo-router";
-import { PlantlyButton } from "@/components/PlantlyButton";
 import { StatusBar } from "expo-status-bar";
 import { LinearGradient } from "expo-linear-gradient";
+
+import { theme } from "@/theme";
+import { useUserStore } from "@/store/userStore";
+import { PlantlyButton } from "@/components/PlantlyButton";
 import { PlantlyImage } from "@/components/PlantyImage";
 
 export default function OnboardingScreen() {
