@@ -5,6 +5,8 @@ import { PlantlyButton } from "@/components/PlantlyButton";
 import { useRouter } from "expo-router";
 import { PlantCard } from "@/components/PlantCard";
 
+//  app/(tabs)/(home)/index.tsx => /
+
 export default function App() {
   const router = useRouter();
   const plants = usePlantStore((state) => state.plants);
