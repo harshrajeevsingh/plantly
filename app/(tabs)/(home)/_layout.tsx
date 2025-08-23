@@ -24,7 +24,7 @@ export default function Layout() {
         }}
       />
       <Stack.Screen
-        name="plants/[plantId]"
+        name="plant/[plantId]"
         options={{
           title: "",
           // headerBackTitleVisible: false,
